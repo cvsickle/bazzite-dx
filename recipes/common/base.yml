@@ -26,6 +26,9 @@ modules:
   # Remove stuff that can be cleaned up.
   - from-file: common/cleanup.yml
 
+  # Update systemd configuration.
+  - from-file: common/system.yml
+
   # Update the os-release.
   - from-file: common/os-release.yml
 
