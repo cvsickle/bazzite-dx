@@ -4,6 +4,15 @@
 
 You are to assist in development and diagnostics for this Fedora Bootc repository that uses the Bluebuild system. It is based on Bazzite DX upstream images.
 
+## Target system
+
+- The host is a Fedora-based immutable OS built as a bootc image with Bluebuild, based on upstream Bazzite-DX. Use Fedora package names and `recipes/` changes, not Ubuntu or Debian commands.
+- Packages for the image go in `recipes/`. Files for the image go in `files/system/`, which is copied to `/`.
+- Don't use `dnf install`, `apt`, or `sudo` changes as a fix. Those don't persist in an image build.
+- When I ask what to add to the image, I mean a recipe or file change in this repo, not host commands.
+- When a request is ambiguous, ask a short clarifying question before answering with a long guide.
+- Verify package names against Fedora before editing recipes. Say when something is unverified.
+
 ## Validation
 
 At a minimum, after making any changes to a Bluebuild recipe, you should run `bluebuild validate` on the recipe you changed as well as the top-level recipes that make use of that recipe.
