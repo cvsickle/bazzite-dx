@@ -100,10 +100,10 @@ cosign verify --key cosign.pub ghcr.io/cvsickle/bazzite-dx
 
 - GitHub - [https://github.com/cvsickle/bazzite-dx](https://github.com/cvsickle/bazzite-dx)
 - Codeberg - [https://codeberg.org/cvsickle/bazzite-dx](https://codeberg.org/cvsickle/bazzite-dx)
-- Forgejo (Mirror) - [https://git.cvsickle.com/cvsickle/bazzite-dx](https://git.cvsickle.com/cvsickle/bazzite-dx)
+- Forgejo (Mirror) - [https://git.cvsickle.dev/cvsickle/bazzite-dx](https://git.cvsickle.dev/cvsickle/bazzite-dx)
 
 ## Other custom OS images
 
 - [Bluefin DX](https://github.com/cvsickle/bluefin-dx)
-- [Zirconium](https://github.com/cvsickle/zirconium)
 - [Entrypoint](https://github.com/cvsickle/entrypoint)
+- [Zirconium](https://github.com/cvsickle/zirconium)
